@@ -1,0 +1,357 @@
+body {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  color: #fff;
+  font-family: "Jersey 10", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+  font-size: 1.5rem;
+  text-shadow: 1px 1px #000;
+}
+
+h1 {
+  font-size: 3rem;
+  color: #fafafa;
+  text-transform: uppercase;
+  padding: 20px;
+  border-radius: 20px;
+  background: #4e3b31f0;
+  box-shadow:
+    15px 15px 30px rgb(25, 25, 25),
+    -15px -15px 30px rgb(60, 60, 60);
+  font-family: "Jersey 10", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+
+.contenedor {
+  display: flex;
+  background-image: url("../../imagenes/form.png");
+  background-size: cover;
+  background-position: center;
+  width: 100%;
+  height: 100vh;
+  background-repeat: no-repeat;
+  align-items: center;
+  justify-content: center;
+  flex-direction: row;
+}
+
+.izquierda {
+  width: 35%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.centro {
+  width: 30%;
+  height: 100%;
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  padding-top: 40px;
+  flex-direction: column;
+}
+
+.derecha {
+  width: 35%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+}
+
+.jugador {
+  width: 350px;
+  height: 500px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  background: #4e3b31f0;
+  box-shadow:
+    15px 15px 30px rgb(25, 25, 25),
+    -15px -15px 30px rgb(60, 60, 60);
+}
+
+#imgJugador {
+  margin-top: 50px;
+  height: 200px;
+  width: 200px;
+}
+
+/* Botones de habilidades */
+
+.habilidades {
+  margin-top: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5em;
+  border-radius: 0.5em;
+  font-family: "Jersey 10", sans-serif;
+  font-style: normal;
+  font-size: 1.7rem;
+}
+
+.habilidad {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  font-size: 1em;
+  font-weight: bold;
+  color: #fff;
+  text-shadow: 1px 1px #000;
+  position: relative;
+}
+
+.habilidad input[type="radio"] {
+  appearance: none;
+  width: 1.5em;
+  height: 1.5em;
+  background: rgb(87, 223, 87);
+  border: none;
+  box-shadow:
+    0 0 0 0.15em #000,
+    0 0 0 0.3em #fff,
+    0 0 0 0.45em #000;
+  image-rendering: pixelated;
+  margin: 0;
+  transition: all 0.1s steps(1);
+  position: relative;
+}
+
+.habilidad input[type="radio"]::before {
+  content: "";
+  display: block;
+  width: 0.75em;
+  height: 0.75em;
+  background: #fff;
+  margin: auto;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%) scale(0);
+  transition: transform 0.1s ease-out;
+  box-shadow: 0 0 0 1px #000;
+}
+
+.habilidad input[type="radio"]:checked::before {
+  transform: translate(-50%, -50%) scale(1);
+  background: #000;
+}
+
+.habilidad input[type="radio"]:hover {
+  background: #ff8c42;
+}
+
+.habilidad input[type="radio"]:active {
+  background: #e55a2b;
+  transform: translateY(0.125em);
+}
+
+.habilidad input[type="radio"]:focus-visible {
+  outline: 2px dashed #fff;
+  outline-offset: 0.2em;
+}
+
+.centro img {
+  height: 100px;
+  margin-bottom: 10px;
+  transform-origin: center;
+  display: block;
+}
+
+#logoVS {
+  animation:
+    rotateLogo 2s ease-in-out infinite,
+    scaleLogo 2.4s ease-in-out infinite;
+}
+
+@keyframes rotateLogo {
+  0%,
+  100% {
+    transform: rotate(-5deg) scale(1);
+  }
+  50% {
+    transform: rotate(5deg) scale(1);
+  }
+}
+
+@keyframes scaleLogo {
+  0%,
+  100% {
+    transform: scale(0.95);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+}
+
+.historial {
+  width: 250px;
+  height: 450px;
+  border-radius: 30px;
+  background: #4e3b31f0;
+  box-shadow:
+    15px 15px 30px rgb(25, 25, 25),
+    -15px -15px 30px rgb(60, 60, 60);
+  font-size: 1.4rem;
+  padding: 20px;
+}
+
+.empezar {
+  width: 60%;
+  font-size: 3.3rem;
+  color: #fafafa;
+  text-transform: uppercase;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: 2px solid #4caf50;
+  background: #4e3b31f0;
+  box-shadow: 3px 3px #4caf50;
+  cursor: pointer;
+  margin: 20px 0;
+  font-family: "Jersey 10", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+  text-shadow: 1px 1px #000;
+}
+
+.empezar:active {
+  box-shadow: none;
+  transform: translate(3px, 3px);
+}
+
+.empezar:hover {
+  color: #4caf50;
+  transition: 0.2s linear;
+}
+
+.atacar {
+  display: none;
+  width: 60%;
+  font-size: 3.3rem;
+  color: #fafafa;
+  text-transform: uppercase;
+  padding: 10px 20px;
+  border-radius: 10px;
+  border: 2px solid #ff4444;
+  background: #4e3b31f0;
+  box-shadow: 3px 3px #ff4444;
+  cursor: pointer;
+  margin: 20px 0;
+  font-family: "Jersey 10", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+  text-shadow: 1px 1px #000;
+}
+
+.atacar:active {
+  box-shadow: none;
+  transform: translate(3px, 3px);
+}
+
+.atacar:hover {
+  color: #ff4444;
+  transition: 0.2s linear;
+}
+
+.enemigo {
+  width: 350px;
+  height: 500px;
+  border-radius: 30px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  background: #4e3b31f0;
+  box-shadow:
+    15px 15px 30px rgb(25, 25, 25),
+    -15px -15px 30px rgb(60, 60, 60);
+}
+
+#imgEnemigo {
+  margin-top: 50px;
+  height: 200px;
+  width: 200px;
+}
+
+/* Barras de vida */
+.barraVida {
+  width: 300px;
+  margin: 12px 0;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.barraVidaFondo {
+  flex: 1;
+  height: 18px;
+  background: #333;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.03);
+}
+
+.barraVidaRelleno {
+  height: 100%;
+  width: 100%;
+  background: #4caf50;
+  transition: width 300ms ease;
+}
+
+.barraVidaTexto {
+  min-width: 72px;
+  text-align: right;
+  color: #fff;
+  font-family: "Jersey 10", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+  text-shadow: 1px 1px #000;
+  font-size: 1.7rem;
+}
+
+#preguntaContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  gap: 20px;
+  padding: 20px;
+}
+
+#preguntaTexto {
+  text-align: center;
+  font-size: 1.4rem;
+  color: #fff;
+  text-shadow: 1px 1px #000;
+  max-width: 100%;
+}
+
+#opciones {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  align-items: center;
+  width: 100%;
+  padding-right: 20px;
+}
+
+#opcion1Texto,
+#opcion2Texto,
+#opcion3Texto {
+  font-size: 1.2rem;
+  color: #fff;
+  text-shadow: 1px 1px #000;
+}
+
+#contador {
+  font-size: 2.5rem;
+  color: #ffcc00;
+  text-align: center;
+}

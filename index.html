@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="public/css/estilo.css" />
+    <title>FULL STACK FRONTIER</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Jersey+10&display=swap" rel="stylesheet">
+</head>
+
+<body>
+    <div class="inicioImagen">
+        <div class="botonesInicio">
+            <button class="jugar" id="jugar">Jugar</button>
+            </br>
+            <button class="tabla" id="tabla">Tabla</button>
+            </br>
+            <button class="info" id="info">Información</button>
+        </div>
+    </div>
+
+</body>
+<script>
+    document.addEventListener('DOMContentLoaded', function () {
+        var jugar = document.getElementById('jugar');
+        var tabla = document.getElementById('tabla');
+        var info = document.getElementById('info');
+        if (jugar) {
+            jugar.addEventListener('click', function () {
+                try {
+                    localStorage.removeItem('vencido_alex');
+                    localStorage.removeItem('vencido_yassin');
+                    localStorage.removeItem('vencido_final');
+                    localStorage.removeItem('tiempo_pelea_total');
+                } catch (e) {
+                }
+                window.location.href = 'views/selecciónPersonajes.php';
+            });
+        }
+        if (tabla) {
+            tabla.addEventListener('click', function () {
+                window.location.href = 'views/leaderboard.php';
+            });
+        }
+        if (info) {
+            info.addEventListener('click', function () {
+                window.location.href = 'views/sobreNosotros.php';
+            });
+        }
+    });
+</script>
+
+</html>
