@@ -7,10 +7,8 @@ if (!isset($_SESSION['admin'])) {
 
 require_once '../Modelo/DB.php';
 
-// استقبال نوع الترتيب من الرابط، الافتراضي هو النقاط (puntos)
 $sort = isset($_GET['sort']) ? $_GET['sort'] : 'puntos';
 
-// استدعاء الدالة مع تمرير نوع الترتيب (تأكد من تحديث الدالة في DB.php كما شرحنا سابقاً)
 $scores = listarPuntuacion(20, $sort);
 
 ?>
@@ -58,7 +56,6 @@ $scores = listarPuntuacion(20, $sort);
       box-shadow: 0 0 5px #4caf50;
     }
 
-    /* CONTENEDOR DE BOTONES - FIJO EN LA PARTE INFERIOR */
     .contenedor-panel {
       position: fixed;
       bottom: 0;
@@ -123,6 +120,8 @@ $scores = listarPuntuacion(20, $sort);
     }
   </style>
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="icon" type="image/png" href="../public/imagenes/favicon.ico">
+
 </head>
 
 <body>

@@ -19,6 +19,8 @@ $fotoPath = $_SESSION['foto'];
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Jersey+10&display=swap" rel="stylesheet">
+    <link rel="icon" type="image/png" href="../public/imagenes/favicon.ico">
+
   <style>
     h2 {
       font-size: 2.5rem;
